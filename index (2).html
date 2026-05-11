@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SVV Oil Stores – Sri Valga Valamudan Oil Stores. Traditional cold-pressed groundnut, sesame & coconut oils in Cuddalore, Tamil Nadu. 100% natural, chemical-free.">
+  <meta name="keywords" content="SVV Oil Stores, traditional oil, chekku oil, groundnut oil, sesame oil, coconut oil, Cuddalore, Tamil Nadu, natural oil">
+  <meta property="og:title" content="SVV Oil Stores – Traditional Natural Oils">
+  <meta property="og:description" content="100% pure traditional chekku oils. No chemicals, no preservatives. Trusted by 1000+ customers.">
+  <title>SVV Oil Stores — Sri Valga Valamudan | Traditional Natural Oils</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Cormorant+Garamond:wght@400;500;600&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================== LOADER ======================== -->
+<div id="loader">
+  <div class="loader-logo">🛢️ SVV Oil Stores</div>
+  <div style="color:rgba(255,220,120,.5);font-size:.85rem;margin-bottom:24px;letter-spacing:2px">
+    Sri Valga Valamudan Oil Stores
+  </div>
+  <div class="loader-bar"><div class="loader-fill"></div></div>
+</div>
+
+<!-- ======================== NAVBAR ======================== -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-icon">🛢️</div>
+    <div class="nav-logo-text">
+      <h2>SVV Oil Stores</h2>
+      <p>Sri Valga Valamudan</p>
+    </div>
+  </a>
+
+  <div class="nav-links">
+    <a href="#hero"     class="active">Home</a>
+    <a href="#pride">Our Pride</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+    <a href="#faq">FAQ</a>
+    <a href="admin/login.php" target="_blank" style="border:1px solid rgba(212,160,23,.3);border-radius:8px">Admin</a>
+  </div>
+
+  <div class="nav-right">
+    <button class="cart-btn" onclick="showToast('🛒 Cart feature — use Order Now buttons to place orders!')">
+      🛒
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="theme-btn" id="themeBtn" title="Toggle theme">🌙</button>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="#hero"     onclick="">Home</a>
+  <a href="#pride">Our Pride</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+  <a href="#faq">FAQ</a>
+</div>
+
+<!-- ======================== HERO ======================== -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-glow"></div>
+
+  <!-- Decorative oil drops -->
+  <div style="position:absolute;top:15%;left:8%;font-size:3rem;opacity:.08;animation:heroPulse 3s ease infinite">🫙</div>
+  <div style="position:absolute;top:60%;right:6%;font-size:4rem;opacity:.06;animation:heroPulse 4s ease 1s infinite">🌿</div>
+  <div style="position:absolute;bottom:20%;left:12%;font-size:2.5rem;opacity:.07;animation:heroPulse 5s ease 2s infinite">🥥</div>
+  <div style="position:absolute;top:25%;right:15%;font-size:2rem;opacity:.06;animation:heroPulse 3.5s ease .5s infinite">🪔</div>
+
+  <div class="hero-content">
+    <div class="hero-badge">🌿 100% Natural Traditional Oils</div>
+
+    <h1 class="hero-title">
+      SVV Oil<br><em>Stores</em>
+    </h1>
+
+    <p class="hero-subtitle">Sri Valga Valamudan Oil Stores</p>
+    <p class="hero-tagline">Cuddalore, Tamil Nadu &nbsp;·&nbsp; Traditional Chekku Oils Since 5+ Years</p>
+
+    <!-- Phone numbers -->
+    <div class="hero-phones">
+      <a href="tel:8072214707" class="hero-phone">📞 80722 14707</a>
+      <a href="tel:9342549594" class="hero-phone">📞 93425 49594</a>
+    </div>
+
+    <!-- CTA Buttons -->
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">
+        🛒 Explore Products
+      </button>
+      <button class="btn-outline" onclick="openOrderFromNav()">
+        📦 Place Order
+      </button>
+    </div>
+
+    <!-- Hero Stats -->
+    <div class="hero-stats stats-row">
+      <div class="hero-stat">
+        <strong><span class="count-up" data-target="5">0</span>+</strong>
+        <span>Years Experience</span>
+      </div>
+      <div class="hero-stat">
+        <strong><span class="count-up" data-target="1000">0</span>+</strong>
+        <span>Happy Customers</span>
+      </div>
+      <div class="hero-stat">
+        <strong>100%</strong>
+        <span>Natural</span>
+      </div>
+      <div class="hero-stat">
+        <strong>0</strong>
+        <span>Chemicals</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-dot"></div>
+  </div>
+</section>
+
+<!-- ======================== OUR PRIDE ======================== -->
+<section id="pride">
+  <div class="section-header">
+    <span class="section-label">🏅 Our Heritage</span>
+    <h2 class="section-title">Our Pride – <span>Traditional Oil Making</span> Process</h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">
+      Crafting the purest oils using centuries-old traditional methods, preserving every drop of nutrition and goodness.
+    </p>
+  </div>
+
+  <!-- Pride Content -->
+  <div class="pride-text reveal">
+    <p>
+      Our traditional oil brand has been <strong>successfully serving customers for more than 5 years</strong>,
+      trusted by over <strong>1000+ happy and beneficial customers</strong> across Tamil Nadu.
+      We use naturally selected <strong>premium groundnuts, sesame, and coconuts</strong>, gently crushed
+      using traditional wooden chekku / rotary oil machine methods in <strong>low heat conditions</strong>
+      to preserve all nutrients. Oils are naturally refined using <strong>sunlight purification methods</strong> —
+      <strong>no chemicals, no preservatives, no artificial refining</strong>.
+      Just 100% pure, healthy, natural traditional oils, the way nature intended.
+    </p>
+  </div>
+
+  <!-- Process Timeline -->
+  <div class="process-timeline">
+    <div class="process-step reveal">
+      <div class="step-num">1</div>
+      <div class="step-icon">🌾</div>
+      <div class="step-title">Selecting Premium Seeds</div>
+      <div class="step-desc">Handpicked finest quality groundnuts, sesame & coconuts</div>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">2</div>
+      <div class="step-icon">⚙️</div>
+      <div class="step-title">Traditional Grinding</div>
+      <div class="step-desc">Slow-ground using traditional wooden chekku machines</div>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">3</div>
+      <div class="step-icon">🫙</div>
+      <div class="step-title">Natural Oil Extraction</div>
+      <div class="step-desc">Cold-pressed extraction preserving all vital nutrients</div>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">4</div>
+      <div class="step-icon">☀️</div>
+      <div class="step-title">Sunlight Purification</div>
+      <div class="step-desc">Natural sunlight refining — zero chemicals involved</div>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-num">5</div>
+      <div class="step-icon">📦</div>
+      <div class="step-title">Hygienic Packing</div>
+      <div class="step-desc">Sealed fresh and delivered safely to your doorstep</div>
+    </div>
+  </div>
+
+  <!-- Why Choose Us -->
+  <div class="section-header" style="margin-top:32px">
+    <span class="section-label">✨ Why Us</span>
+    <h2 class="section-title">Why Choose <span>SVV Oil Stores?</span></h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card reveal">
+      <div class="feature-icon">🌿</div>
+      <h3 class="feature-title">100% Natural & Pure</h3>
+      <p class="feature-desc">Absolutely no chemicals, preservatives, or artificial additives. What you get is pure nature in every drop.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🏺</div>
+      <h3 class="feature-title">Traditional Methods</h3>
+      <p class="feature-desc">Using authentic wooden chekku machines that preserve the original taste, aroma, and nutritional value of the oil.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">❤️</div>
+      <h3 class="feature-title">Heart Healthy</h3>
+      <p class="feature-desc">Cold-pressed oils retain natural antioxidants and vitamins that are beneficial for heart, skin, and overall health.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">🚚</div>
+      <h3 class="feature-title">Fast Delivery</h3>
+      <p class="feature-desc">Quick and safe delivery across Cuddalore and surrounding districts. Fresh oil straight to your doorstep.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">💰</div>
+      <h3 class="feature-title">Fair Pricing</h3>
+      <p class="feature-desc">Premium quality at honest prices. No middlemen, no hidden costs — direct from our oil press to your home.</p>
+    </div>
+    <div class="feature-card reveal">
+      <div class="feature-icon">⭐</div>
+      <h3 class="feature-title">1000+ Happy Families</h3>
+      <p class="feature-desc">Over five years of trust, goodness, and satisfaction. Thousands of families cook with confidence using our oils.</p>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-row" style="display:flex;gap:32px;justify-content:center;flex-wrap:wrap;margin:48px 0 64px;padding:32px;background:linear-gradient(135deg,rgba(212,160,23,.08),rgba(212,160,23,.04));border-radius:24px;border:1px solid rgba(212,160,23,.15)">
+    <div style="text-align:center">
+      <div style="font-family:var(--font-display);font-size:3rem;color:var(--gold);font-weight:700">
+        <span class="count-up" data-target="5">0</span>+
+      </div>
+      <div style="color:var(--text-light);font-size:.85rem;text-transform:uppercase;letter-spacing:1px">Years Experience</div>
+    </div>
+    <div style="text-align:center">
+      <div style="font-family:var(--font-display);font-size:3rem;color:var(--gold);font-weight:700">
+        <span class="count-up" data-target="1000">0</span>+
+      </div>
+      <div style="color:var(--text-light);font-size:.85rem;text-transform:uppercase;letter-spacing:1px">Customers Served</div>
+    </div>
+    <div style="text-align:center">
+      <div style="font-family:var(--font-display);font-size:3rem;color:var(--gold);font-weight:700">100%</div>
+      <div style="color:var(--text-light);font-size:.85rem;text-transform:uppercase;letter-spacing:1px">Natural & Pure</div>
+    </div>
+    <div style="text-align:center">
+      <div style="font-family:var(--font-display);font-size:3rem;color:var(--gold);font-weight:700">0</div>
+      <div style="color:var(--text-light);font-size:.85rem;text-transform:uppercase;letter-spacing:1px">Chemicals Used</div>
+    </div>
+  </div>
+
+  <!-- Testimonials -->
+  <div class="section-header">
+    <span class="section-label">💬 Testimonials</span>
+    <h2 class="section-title">What Our <span>Customers Say</span></h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="testimonials-slider">
+    <div class="testimonials-track" id="testimonialTrack"></div>
+    <div class="slider-nav" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ======================== PRODUCTS ======================== -->
+<section id="products">
+  <div class="section-header">
+    <span class="section-label">🛢️ Our Products</span>
+    <h2 class="section-title">Pure Traditional <span>Oils & Products</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc">Every product is cold-pressed, chemical-free, and packed fresh for you.</p>
+  </div>
+
+  <!-- Controls -->
+  <div class="products-controls">
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="productSearch" placeholder="Search products…">
+    </div>
+    <div class="filter-chips">
+      <button class="chip active" data-filter="all">All Products</button>
+      <button class="chip" data-filter="cooking">Cooking Oils</button>
+      <button class="chip" data-filter="spiritual">Spiritual</button>
+      <button class="chip" data-filter="sweetener">Sweetener</button>
+    </div>
+  </div>
+
+  <!-- Product Grid (rendered by JS) -->
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- ======================== CONTACT ======================== -->
+<section id="contact">
+  <div class="section-header">
+    <span class="section-label" style="background:rgba(212,160,23,.15);border-color:rgba(212,160,23,.3)">📍 Find Us</span>
+    <h2 class="section-title" style="color:var(--gold)">Visit or <span style="color:var(--gold-light)">Contact Us</span></h2>
+    <div class="section-divider"></div>
+    <p class="section-desc" style="color:rgba(255,255,255,.5)">We're always happy to hear from you.</p>
+  </div>
+
+  <div class="contact-grid">
+    <!-- Contact Info -->
+    <div class="contact-info reveal-left">
+      <h3>SVV Oil Stores</h3>
+      <p style="color:rgba(255,255,255,.5);font-size:.9rem;margin-bottom:32px;line-height:1.7">
+        Sri Valga Valamudan Oil Stores — your trusted source for pure, traditional, cold-pressed oils in Cuddalore.
+      </p>
+
+      <div class="contact-item">
+        <div class="contact-icon">📍</div>
+        <div class="contact-text">
+          <h4>Address</h4>
+          <p>SVV Oil Stores, Nellikuppam Main Road,<br>
+             Opp. Krishnasamy Polytechnic College,<br>
+             S. Kumarapuram, Cuddalore, Tamil Nadu.</p>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">📞</div>
+        <div class="contact-text">
+          <h4>Phone Numbers</h4>
+          <a href="tel:8072214707">📱 80722 14707</a><br>
+          <a href="tel:9342549594">📱 93425 49594</a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">💬</div>
+        <div class="contact-text">
+          <h4>WhatsApp</h4>
+          <a href="https://wa.me/918072214707?text=Hello%20SVV%20Oil%20Stores%2C%20I%20would%20like%20to%20place%20an%20order." target="_blank">
+            Chat with us on WhatsApp →
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <div class="contact-icon">🕐</div>
+        <div class="contact-text">
+          <h4>Business Hours</h4>
+          <p>Monday – Saturday: 8:00 AM – 8:00 PM<br>
+             Sunday: 9:00 AM – 2:00 PM</p>
+        </div>
+      </div>
+
+      <div style="margin-top:32px">
+        <a href="https://wa.me/918072214707?text=Hello%20SVV%20Oil%20Stores%2C%20I%20want%20to%20place%20an%20order." target="_blank">
+          <button class="btn-primary">💬 WhatsApp Order</button>
+        </a>
+        &nbsp;
+        <button class="btn-outline" style="border-color:rgba(212,160,23,.5);color:var(--gold)" onclick="openOrderFromNav()">
+          📦 Online Order
+        </button>
+      </div>
+    </div>
+
+    <!-- Google Map -->
+    <div class="reveal">
+      <div class="map-wrap">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3913.0!2d79.7!3d11.75!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDQ1JzAwLjAiTiA3OcKwNDInMDAuMCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          width="100%" height="420" style="border:0" allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="SVV Oil Stores Location">
+        </iframe>
+      </div>
+      <p style="color:rgba(255,255,255,.4);font-size:.8rem;text-align:center;margin-top:12px">
+        📍 Nellikuppam Main Road, Opp. Krishnasamy Polytechnic College, S. Kumarapuram, Cuddalore
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FAQ ======================== -->
+<section id="faq">
+  <div class="section-header">
+    <span class="section-label">❓ FAQ</span>
+    <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q">
+        What makes SVV Oil Stores different from regular oil brands?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        <p>We use traditional wooden chekku / rotary machines to cold-press oils at low temperatures. This preserves all natural vitamins, antioxidants, and nutrients that are lost in industrially refined oils. No chemicals, no bleaching, no deodorizing — just pure, natural oil.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">
+        Do you deliver outside Cuddalore?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        <p>Yes! We deliver across Tamil Nadu and beyond. Delivery charge within Cuddalore district is ₹100. For orders outside Cuddalore, a charge of ₹200 applies. Delivery time is typically 1–3 business days.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">
+        What is the shelf life of your oils?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        <p>Our cold-pressed oils, when stored in a cool, dry place away from direct sunlight, last 6–12 months. Since they contain no preservatives, we recommend ordering in smaller quantities for maximum freshness. Sesame oil typically lasts longer than groundnut oil.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">
+        How do I place an order?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        <p>You can order online through our website by clicking "Order Now" on any product. You can also call us at 80722 14707 or 93425 49594, or send us a WhatsApp message. We accept UPI payments (Google Pay, PhonePe, Paytm).</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">
+        Is your groundnut oil safe for people with allergies?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        <p>People with peanut allergies should avoid our groundnut oil. Our sesame and coconut oils are processed separately and are generally safe, but we recommend consulting your doctor if you have specific allergies. All our oils are processed using clean, dedicated equipment.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">
+        Can I visit your store directly?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-a">
+        <p>Absolutely! We welcome you at our store located at Nellikuppam Main Road, Opposite Krishnasamy Polytechnic College, S. Kumarapuram, Cuddalore. We are open Monday–Saturday from 8 AM to 8 PM and Sunday from 9 AM to 2 PM.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FOOTER ======================== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>🛢️ SVV Oil Stores</h3>
+      <p style="color:rgba(212,160,23,.6);font-size:.85rem">Sri Valga Valamudan Oil Stores</p>
+      <p>Bringing the goodness of traditional cold-pressed oils to your family's table for over 5 years. Pure. Natural. Trusted.</p>
+      <div class="social-links">
+        <a href="https://wa.me/918072214707" class="social-link" target="_blank" title="WhatsApp">💬</a>
+        <a href="tel:8072214707"             class="social-link" title="Call">📞</a>
+        <a href="tel:9342549594"             class="social-link" title="Call">📱</a>
+        <a href="#faq"                        class="social-link" title="FAQ">❓</a>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#hero">🏠 Home</a></li>
+        <li><a href="#pride">🏅 Our Pride</a></li>
+        <li><a href="#products">🛢️ Products</a></li>
+        <li><a href="#contact">📍 Contact</a></li>
+        <li><a href="#faq">❓ FAQ</a></li>
+        <li><a href="admin/login.php" target="_blank">🔐 Admin</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Our Products</h4>
+      <ul>
+        <li><a href="#products">🫙 Groundnut Oil — ₹240/L</a></li>
+        <li><a href="#products">🌿 Sesame Oil — ₹400/L</a></li>
+        <li><a href="#products">🥥 Coconut Oil — ₹400/L</a></li>
+        <li><a href="#products">🪔 Deepam Oil — ₹200/L</a></li>
+        <li><a href="#products">🍯 Brown Sugar — ₹80/kg</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2024 SVV Oil Stores — Sri Valga Valamudan Oil Stores. All rights reserved.</p>
+    <p>📍 S. Kumarapuram, Cuddalore, Tamil Nadu &nbsp;|&nbsp; 📞 80722 14707</p>
+  </div>
+</footer>
+
+<!-- ======================== FLOATING BUTTONS ======================== -->
+<div class="float-btns">
+  <a href="https://wa.me/918072214707?text=Hello%20SVV%20Oil%20Stores%21%20I%20am%20interested%20in%20placing%20an%20order."
+     class="float-btn float-wa" target="_blank" title="WhatsApp Order">💬</a>
+  <a href="tel:8072214707" class="float-btn float-call" title="Call Us">📞</a>
+</div>
+
+<!-- Back to Top -->
+<button id="backTop" title="Back to top">↑</button>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+<!-- ======================== ORDER MODAL ======================== -->
+<div class="modal-overlay" id="orderModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>📦 Place Your Order</h3>
+      <button class="modal-close" onclick="closeModal('#orderModal')">✕</button>
+    </div>
+    <div class="modal-body">
+      <form id="orderForm">
+        <!-- Customer Details -->
+        <div class="form-row">
+          <div class="form-group">
+            <label>👤 Customer Name *</label>
+            <input type="text" id="cName" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label>📱 Mobile Number *</label>
+            <input type="tel" id="cMobile" placeholder="10-digit mobile" maxlength="10" required>
+          </div>
+        </div>
+
+        <!-- Product & Qty -->
+        <div class="form-row">
+          <div class="form-group">
+            <label>🛢️ Select Product *</label>
+            <select id="orderProduct" required>
+              <!-- Populated by JS -->
+            </select>
+          </div>
+          <div class="form-group">
+            <label>📏 Quantity *</label>
+            <input type="number" id="orderQty" min="0.5" step="0.5" value="1" required>
+          </div>
+        </div>
+
+        <!-- Address -->
+        <div class="form-group">
+          <label>🏠 Street / Area *</label>
+          <input type="text" id="addrStreet" placeholder="Street name, area, landmark" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>🗺️ District *</label>
+            <input type="text" id="orderDistrict" placeholder="e.g. Cuddalore" required>
+          </div>
+          <div class="form-group">
+            <label>📍 State *</label>
+            <input type="text" id="addrState" value="Tamil Nadu" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>🔢 Pincode *</label>
+          <input type="text" id="addrPincode" placeholder="6-digit pincode" maxlength="6" required>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="order-summary">
+          <h4 style="color:var(--gold);margin-bottom:16px;font-family:var(--font-display)">📋 Order Summary</h4>
+          <div class="summary-row">
+            <span style="color:var(--text-light)">Product</span>
+            <span id="summProductName" style="font-weight:600">—</span>
+          </div>
+          <div class="summary-row">
+            <span style="color:var(--text-light)">Quantity</span>
+            <span id="summQty" style="font-weight:600">—</span>
+          </div>
+          <div class="summary-row">
+            <span style="color:var(--text-light)">Product Total</span>
+            <span id="summProductTotal" style="font-weight:600">—</span>
+          </div>
+          <div class="summary-row">
+            <span style="color:var(--text-light)">Delivery Charge</span>
+            <span id="summDelivery" style="color:var(--terracotta)">—</span>
+          </div>
+          <div class="summary-row summary-total">
+            <span>Grand Total</span>
+            <span id="summGrandTotal">—</span>
+          </div>
+        </div>
+
+        <button type="submit" class="pay-btn" id="payBtn">💳 Pay &amp; Confirm Order</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ======================== PAYMENT MODAL ======================== -->
+<div class="modal-overlay" id="paymentModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>💳 Complete Payment</h3>
+      <button class="modal-close" onclick="closeModal('#paymentModal')">✕</button>
+    </div>
+    <div class="modal-body payment-modal">
+      <!-- QR Code Placeholder -->
+      <div class="qr-placeholder">
+        <span>📱</span>
+        <p>Scan QR Code</p>
+      </div>
+
+      <p style="color:var(--text-light);font-size:.85rem">Pay via UPI / Google Pay / PhonePe / Paytm</p>
+      <div class="upi-id" id="payUpiId">svvoilstores@upi</div>
+
+      <div style="margin:8px 0;font-family:var(--font-display);font-size:1rem;color:var(--text-light)">Order ID:</div>
+      <div style="font-weight:700;color:var(--gold);font-size:1rem;margin-bottom:8px" id="payOrderId">—</div>
+
+      <div style="font-family:var(--font-display);font-size:1rem;color:var(--text-light);margin-bottom:4px">Amount to Pay:</div>
+      <div class="payment-amount" id="payAmount">—</div>
+
+      <div style="background:rgba(212,160,23,.08);border:1px solid rgba(212,160,23,.2);border-radius:10px;padding:12px 16px;margin-bottom:24px;font-size:.82rem;color:var(--text-light);line-height:1.6">
+        📌 After payment, click "I've Paid" below to confirm your order. You will also receive a WhatsApp confirmation.
+      </div>
+
+      <button class="confirm-pay-btn" onclick="confirmPayment()">✅ I've Paid — Confirm Order</button>
+      <button style="width:100%;padding:12px;background:transparent;border:1px solid rgba(212,160,23,.2);border-radius:10px;color:var(--text-light);cursor:pointer;margin-top:10px;font-family:var(--font-body)" onclick="closeModal('#paymentModal')">
+        ← Back to Order
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ======================== SUCCESS MODAL ======================== -->
+<div class="modal-overlay" id="successModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>🎉 Order Confirmed!</h3>
+      <button class="modal-close" onclick="closeModal('#successModal')">✕</button>
+    </div>
+    <div class="modal-body success-modal">
+      <div class="success-icon">✅</div>
+      <h2 class="success-title">Thank You!</h2>
+      <p style="color:var(--text-light);margin-bottom:16px">Your order has been placed successfully.</p>
+      <div class="success-order">Order ID: <span id="successOrderId">—</span></div>
+      <p style="color:var(--text-light);font-size:.875rem;margin-bottom:24px;line-height:1.7">
+        Our team will contact you shortly to confirm delivery details.
+        For any queries, call us at <strong>80722 14707</strong> or <strong>93425 49594</strong>.
+      </p>
+      <a id="whatsappOrderLink" href="#" target="_blank">
+        <button class="confirm-pay-btn" style="margin-bottom:12px">💬 Send WhatsApp Confirmation</button>
+      </a>
+      <button style="width:100%;padding:13px;background:transparent;border:1px solid rgba(212,160,23,.2);border-radius:12px;color:var(--text-light);cursor:pointer;font-family:var(--font-body)" onclick="closeModal('#successModal')">
+        Continue Shopping
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ======================== SCRIPTS ======================== -->
+<script src="script.js"></script>
+</body>
+</html>
